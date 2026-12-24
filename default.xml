@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com/CuriousMuggles" />
+  <default revision="master" remote="github" sync-j="4" />
+  <project name="DevMux" path="DevMux" revision="4e1e6763b755d5acb4fd62ce37e6d1a4eb8ba11a" />
+  <project name="devmux-plugin-usb-relay" path="plugins/usb-relay" revision="7cefd18df1653857325c59d1717d9ba6033077b6" />
+  <project name="devmux-plugin-db-flash" path="plugins/db-flash" revision="85b13e3683a4d32871142b556fe3b714cb301d1f" />
+  <project name="devmux-plugin-mijia" path="plugins/mijia" revision="6faf8288bd1b1f9e612b3c5e1b3d8f01a142293c" />
+  <project name="devmux-plugin-ebpf" path="plugins/ebpf" revision="1c997b0bec729f64a1bfac07ceef6b46b104feac" />
+</manifest>
