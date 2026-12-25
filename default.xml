@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com/CuriousMuggles" />
+  <default revision="master" remote="github" sync-j="4" />
+  <project name="DevMux" path="DevMux" revision="69749af1a30881e32e0ea5d95b055878cd46ceb5">
+    <copyfile src="docs/internal/流程/工作区规则.md" dest="AGENTS.md" />
+  </project>
+  <project name="devmux-plugin-usb-relay" path="plugins/usb-relay" revision="dab750faaac7deef72438da29036681291f41ef9" />
+  <project name="devmux-plugin-db-flash" path="plugins/db-flash" revision="cdae6fac300bc7a1fb91f83a6f36ad9e66cd6781" />
+  <project name="devmux-plugin-mijia" path="plugins/mijia" revision="03495a39c733239943350fff36c550fb30dc4cbd" />
+  <project name="devmux-plugin-ebpf" path="plugins/ebpf" revision="ed58bb4180b395820649890024dec45bdc938d56" />
+</manifest>
